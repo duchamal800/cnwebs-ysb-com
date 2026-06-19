@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duchamal800.github.io/cnwebs-ysb-com/sitemap.xml
